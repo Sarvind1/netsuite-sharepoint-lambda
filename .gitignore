@@ -1,0 +1,88 @@
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+*.env
+creds.txt
+credentials*
+*secret*
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Build and Distribution
+*.dist
+*.whl
+*.tar.gz
+*.zip
+
+# AWS Lambda Artifacts
+lambda_function.zip
+lambda_layer.zip
+lambda_sharepoint_layer.zip
+
+# Data Files and CSV Exports
+*.csv
+*.xlsx
+*.xls
+search_*_downloaded.*
+search_*.csv
+
+# Testing and Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS Files
+.DS_Store
+Thumbs.db
+*.log
+
+# Node modules (if any frontend code)
+node_modules/
+npm-debug.log*
+
+# Temporary files
+*.tmp
+*.temp
